@@ -16,9 +16,9 @@ Specializing in deterministic web systems, high-velocity automation engines, sea
 ---
 
 ### 💻 Technical Stack
-* **Languages & Frameworks:** Python (FastAPI, AsyncIO), React 18, TypeScript, Tailwind CSS, Modern HTML5/ES6+
+* **Languages & Frameworks:** Rust, C, C++, Python (FastAPI, Django, AsyncIO), Node.js, React 18, TypeScript, Tailwind CSS, Modern HTML5/ES6+
 * **Data & Storage:** Neo4j Graph DB, PostgreSQL, SQLite, Temporal.io Workflows
-* **Cloud & Security:** Google Cloud Platform (Cloud Run, Vertex AI), AWS, Cloudflare DNSSEC/HSTS, Rootless Docker
+* **Cloud & Security:** Google Cloud Platform (Cloud Run, Vertex AI), AWS, Kubernetes, Cloudflare DNSSEC/HSTS, Rootless Docker
 
 ---
 
