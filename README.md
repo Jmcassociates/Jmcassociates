@@ -9,7 +9,7 @@ Specializing in deterministic web systems, high-velocity automation engines, sea
 ### 🛠️ Core Technology & Ecosystems
 
 * **JMc Associates, LLC (Enterprise CAS™ Engine)**: Proprietary Client Acquisition Systems combining FastAPI backends, Cloudflare edge security, hardened database architectures, and automated CRM pipelines.
-* **ModernCYPH3R**: Technical authority hub for zero trust network logic, security-first DevOps, and client-side deterministic sizing calculators.
+* **[ModernCYPH3R (The Architect's Ledger)](https://ledger.moderncyph3r.com)**: Technical authority publication and engineering Substack delivering forensic analyses on zero trust network architecture, systemic software failures, security-first infrastructure, and client-side deterministic sizing calculators.
 * **VeritySEO Platform**: Generative search optimization engines and structured JSON-LD schema pipelines built for technical search-intent capture.
 * **CryptoSkeptic.org**: On-chain transaction telemetry, UTXO forensic path tracing, and cryptographic protocol audit tools.
 
